@@ -1,9 +1,9 @@
 import { Card, CardContent } from "@/components/ui/card";
+import data from "@/public/Excom/2025/2025.json";
+import { Linkedin } from "lucide-react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Linkedin } from "lucide-react";
-import data from "@/public/Excom/2025/2025.json";
-import type { Metadata } from "next";
 
 export const metadata: Metadata = {
 	title: "SB Excom 2025",

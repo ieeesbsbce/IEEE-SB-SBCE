@@ -1,7 +1,7 @@
 import EventCard from "@/components/custom/event-card";
-import Link from "next/link";
-import { MoveRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { MoveRight } from "lucide-react";
+import Link from "next/link";
 
 export async function FeaturedEvents() {
 	let featuredEvents = [];
@@ -14,14 +14,17 @@ export async function FeaturedEvents() {
 		);
 		const events = await res.json();
 		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		featuredEvents = events.flat().slice(0, 3).map((e: any) => ({
-			id: e.id,
-			title: e.title,
-			date: e.event_date,
-			image: e.image_url,
-			hint: e.description || e.title,
-			link: e.registration_link,
-		}));
+		featuredEvents = events
+			.flat()
+			.slice(0, 3)
+			.map((e: any) => ({
+				id: e.id,
+				title: e.title,
+				date: e.event_date,
+				image: e.image_url,
+				hint: e.description || e.title,
+				link: e.registration_link,
+			}));
 	} catch (error) {
 		console.error("Failed to fetch featured events:", error);
 	}

@@ -1,6 +1,3 @@
-import type { Metadata } from "next";
-import { Fira_Mono } from "next/font/google";
-import localFont from "next/font/local";
 import { SiteShell } from "@/components/custom/site-shell";
 import {
 	DEFAULT_OG_IMAGE,
@@ -9,6 +6,10 @@ import {
 	SITE_NAME,
 	SITE_URL,
 } from "@/lib/seo";
+import { Analytics } from "@vercel/analytics/next";
+import type { Metadata } from "next";
+import { Fira_Mono } from "next/font/google";
+import localFont from "next/font/local";
 
 import "./globals.css";
 
@@ -110,6 +111,7 @@ export default function RootLayout({
 		<html lang="en" className={`${font.variable} ${fontMono.variable}`}>
 			<body>
 				<SiteShell>{children}</SiteShell>
+				<Analytics />
 			</body>
 		</html>
 	);
