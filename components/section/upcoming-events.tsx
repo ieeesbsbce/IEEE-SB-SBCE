@@ -197,8 +197,11 @@ export default function UpcomingEvents() {
 							className="overflow-x-auto pb-4 scrollbar-hide"
 						>
 							<div className="flex gap-6 px-4">
-								{upcomingEvents.map((event) => (
-									<UpcomingEventCard key={event.id} event={event} />
+								{upcomingEvents.map((event, index) => (
+									<UpcomingEventCard
+										key={`${event.id ?? "upcoming"}-${index}`}
+										event={event}
+									/>
 								))}
 							</div>
 						</div>
@@ -242,8 +245,11 @@ export default function UpcomingEvents() {
 					{passedUpcomingEvents.length > 0 && (
 						<div className="mb-10">
 							<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto justify-items-center">
-								{passedUpcomingEvents.map((event) => (
-									<UpcomingEventCard key={event.id} event={event} />
+								{passedUpcomingEvents.map((event, index) => (
+									<UpcomingEventCard
+										key={`${event.id ?? "passed"}-${index}`}
+										event={event}
+									/>
 								))}
 							</div>
 						</div>
@@ -255,9 +261,9 @@ export default function UpcomingEvents() {
 
 					{pastEvents.length > 0 && (
 						<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-							{pastEvents.map((event) => (
+							{pastEvents.map((event, index) => (
 								<div
-									key={event.id}
+									key={`${event.id ?? "past"}-${index}`}
 									className="group flex flex-col justify-between p-6 rounded-2xl bg-zinc-50 hover:bg-zinc-100 dark:bg-zinc-900/50 dark:hover:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 transition-all duration-300"
 								>
 									<div>

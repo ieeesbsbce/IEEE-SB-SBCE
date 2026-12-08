@@ -3,12 +3,12 @@
 import { useState } from "react";
 
 const excoms = [
-	{ id: "sb", name: "Student Branch", src: "/Excom/2026/ieesbsbce.svg" },
-	{ id: "cs", name: "Computer Society", src: "/Excom/2026/cs.svg" },
-	{ id: "ias", name: "Industry Applications", src: "/Excom/2026/ias.svg" },
-	{ id: "sc", name: "Sensors Council", src: "/Excom/2026/sc.svg" },
-	{ id: "sps", name: "Signal Processing", src: "/Excom/2026/sps.svg" },
-	{ id: "sscs", name: "Solid-State Circuits", src: "/Excom/2026/sscs.svg" },
+	{ id: "sb", name: "Student Branch", src: "/Excom/2026/ieesbsbce.webp" },
+	{ id: "cs", name: "Computer Society", src: "/Excom/2026/cs.webp" },
+	{ id: "ias", name: "Industry Applications", src: "/Excom/2026/ias.webp" },
+	{ id: "sc", name: "Sensors Council", src: "/Excom/2026/sc.webp" },
+	{ id: "sps", name: "Signal Processing", src: "/Excom/2026/sps.webp" },
+	{ id: "sscs", name: "Solid-State Circuits", src: "/Excom/2026/sscs.webp" },
 ];
 
 export function CurrentExecom() {
